@@ -1,0 +1,51 @@
+.register{
+    border: 2px solid;
+    border-radius: 15px;
+    width: 500px;
+    background-color: rgba(133, 135, 152, 0.776);
+    margin:auto;
+    
+}
+.register1{
+    font-weight: bolder;
+    margin-left:190px ;
+    margin-bottom: 60px;
+}
+.register2{
+    gap: 10px;
+    display: grid;
+}
+.register3{
+    border-radius: 5px;
+    width: 300px;
+    height: 30px;
+    font-weight: bold;
+}
+.register4{
+    border-radius: 5px;
+    width: 300px;
+    height: 100px;
+    font-weight: bold
+}
+.register2{
+    justify-content: center;    
+}
+.account{
+    margin-top:10px ;
+    margin-left: 130px;
+    
+}
+.submit1{
+    background-color: black;
+    color: white;
+    width: 100px;
+    height: 40px;
+    border-radius: 5px;
+    margin-top: 20px;
+    margin-left: 190px;
+}
+.password{
+    justify-content: center;
+   
+    text-align: center;
+}
